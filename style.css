@@ -1,0 +1,29 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+#game {
+    width: 400px;
+    height: 400px;
+    background-color: black;
+    margin: 20px auto;
+    position: relative;
+    border: 3px solid white;
+}
+
+.snake {
+    width: 20px;
+    height: 20px;
+    background-color: lime;
+    position: absolute;
+}
+
+.apple {
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    position: absolute;
+}
